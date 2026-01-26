@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./spa/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "build"]
+}
